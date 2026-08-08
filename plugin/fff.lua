@@ -3,6 +3,10 @@ vim.pack.add({
 	{ src = "https://github.com/dmtrKovalenko/fff.nvim" },
 })
 
+vim.keymap.set("n", "ff", function()
+	require("fff").find_files()
+end, { desc = "FFFind files" })
+
 -- installation
 vim.api.nvim_create_autocmd('PackChanged', {
   callback = function(ev)

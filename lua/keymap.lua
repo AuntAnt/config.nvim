@@ -11,8 +11,3 @@ vim.keymap.set("n", "<leader>f", function ()
 	vim.lsp.buf.format({ async = true })
 end, { desc = "Format file" })
 
--- fff find files
-vim.keymap.set("n", "ff", function()
-	require("fff").find_files()
-end, { desc = "FFFind files" })
-
