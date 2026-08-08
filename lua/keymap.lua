@@ -7,6 +7,9 @@ vim.keymap.set({"n", "v"}, "<C-c>", "gcc", { remap = true })
 
 vim.keymap.set({"n", "v"}, "gh", "g^", { desc = "End of line" })
 vim.keymap.set({"n", "v"}, "gl", "g_", { desc = "Start of line" })
+vim.keymap.set("n", "<leader>f", function ()
+	vim.lsp.buf.format({ async = true })
+end, { desc = "Format file" })
 
 -- fff find files
 vim.keymap.set("n", "ff", function()

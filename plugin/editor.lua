@@ -11,6 +11,6 @@ require("nvim-autopairs").setup {
 
 require("lualine").setup({
 	options = {
-		theme = "base16"
+		theme = "kanagawa"
 	}
 })
