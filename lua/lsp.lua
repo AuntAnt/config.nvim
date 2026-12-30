@@ -56,6 +56,14 @@ vim.lsp.config['zls'] = {
     }
 }
 
+vim.lsp.config['json-lsp'] = {
+	cmd = { 'vscode-json-language-server', '--stdio' },
+    filetypes = { 'json', 'jsonc' },
+    init_options = {
+      provideFormatter = true,
+    }
+}
+
 ---@diagnostic disable-next-line: invisible
 for name, _ in pairs(vim.lsp.config._configs) do
     if name ~= '*' then
